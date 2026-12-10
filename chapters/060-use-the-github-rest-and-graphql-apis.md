@@ -1,4 +1,4 @@
-# Use the GitHub REST and GraphQL APIs
+﻿# Use the GitHub REST and GraphQL APIs
 
 ## Goals
 
@@ -13,23 +13,18 @@ Read-only requests may not need authentication for public data, but authenticate
 ## Make a REST request with GitHub CLI
 
 The CLI can handle authentication without manually copying a token into a command:
-+
 ~~~powershell
 gh api repos/a2rp/github-notes
 ~~~
-+
 For a pull request list:
-+
 ~~~powershell
 gh api repos/a2rp/github-notes/pulls --jq '.[].title'
 ~~~
-+
 For a write operation, first read the endpoint documentation and verify the HTTP method, required fields, and token permission. A successful request can change real repository data.
 
 ## A simple GraphQL query
 
 The GraphQL endpoint accepts a query document. This example asks for repository metadata:
-+
 ~~~graphql
 query {
   repository(owner: "a2rp", name: "github-notes") {
@@ -40,7 +35,6 @@ query {
   }
 }
 ~~~
-+
 Use a GraphQL client or the GitHub CLI's GraphQL command. Request only the fields needed. GraphQL has query cost limits and does not remove the need to handle pagination when a connection contains many records.
 
 ## Pagination, errors, and rate limits
