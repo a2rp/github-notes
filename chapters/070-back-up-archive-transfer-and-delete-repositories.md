@@ -1,4 +1,4 @@
-# Back Up, Archive, Transfer, and Delete Repositories
+﻿# Back Up, Archive, Transfer, and Delete Repositories
 
 ## Goals
 
@@ -9,11 +9,9 @@ Create a useful repository backup, understand archiving and transfers, and preve
 A Git clone contains the repository's Git history and files available to that clone. It does not necessarily include all GitHub-specific data such as issues, pull requests, project boards, releases, settings, discussions, secrets, or audit records. Decide which data matters before calling a clone a complete backup.
 
 A simple local mirror can preserve Git refs:
-+
 ~~~powershell
 git clone --mirror https://github.com/OWNER/REPOSITORY.git
 ~~~
-+
 A mirror is useful for Git data, but it does not export all repository metadata. Store backups in a secure location, restrict access, and periodically test restoring them. A backup that has never been tested may not be usable.
 
 ## Archive a repository
