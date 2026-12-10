@@ -23,10 +23,10 @@ Create a GitHub account and install Git for hands-on command-line exercises. Git
 
 1. Study the chapters in order; later topics build on repository and collaboration basics.
 2. Try each workflow in a practice repository before using it on important projects.
-3. Complete the exercises and challenges, then compare your work with the answers in each chapter once its content is added.
+3. Complete the exercises and challenges, then compare your work with the answers at the end of each chapter.
 4. Check GitHub settings and product interfaces against the current GitHub documentation because features can change.
 
-Every completed chapter includes beginner-friendly explanations, practical examples, exercises, a challenge, and answers so you can check your understanding.`r`n`r`nEvery completed chapter includes beginner-friendly explanations, practical examples, exercises, a challenge, and answers so you can check your understanding.
+All 72 chapters are complete. Each chapter includes beginner-friendly explanations, practical examples, exercises, a challenge, and answers so you can check your understanding.
 
 ## Chapters
 
