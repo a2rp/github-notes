@@ -1,4 +1,4 @@
-# Find Vulnerabilities with CodeQL Code Scanning
+﻿# Find Vulnerabilities with CodeQL Code Scanning
 
 ## Goals
 
@@ -17,7 +17,6 @@ GitHub offers default and advanced setup for CodeQL. Default setup is the easies
 For default setup, a repository administrator can use the code scanning settings and select the default option when the repository and plan are eligible. For advanced setup, use GitHub's generated workflow as a starting point, then review language build requirements, permissions, and triggers. Workflow action versions and supported languages change, so follow the current official configuration guide.
 
 A simplified advanced workflow has these logical phases:
-+
 ~~~yaml
 name: CodeQL
 
@@ -41,7 +40,6 @@ jobs:
       - uses: actions/checkout@v7
       - run: echo "Initialize CodeQL, build if required, analyze, and upload results"
 ~~~
-+
 This outline shows triggers and the purpose of permissions. It is not a complete CodeQL workflow; use the generated official template rather than copying an incomplete example into production.
 
 ## Triage an alert
